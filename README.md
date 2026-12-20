@@ -17,7 +17,7 @@
 </p>
 <p align="center">
   <a href="https://www.npmjs.com/package/@gullylabs/id"><img alt="npm @gullylabs/id" src="https://img.shields.io/npm/v/%40gullylabs%2Fid?color=0096A0&label=npm%20%40gullylabs%2Fid"></a>
-  <a href="https://github.com/gully-labs/gully-id-sdk/blob/HEAD/LICENSE"><img alt="Licence" src="https://img.shields.io/github/license/gully-labs/gully-id-sdk?color=0096A0"></a>
+  <a href="https://github.com/oridenhq/gully-id-sdk/blob/HEAD/LICENSE"><img alt="Licence" src="https://img.shields.io/github/license/oridenhq/gully-id-sdk?color=0096A0"></a>
 </p>
 
 **What it is:** The source of the Gully ID packages: `@gullylabs/id` (sign-in client), `@gullylabs/wallet` and `create-gully-app`. MIT.  
